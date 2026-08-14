@@ -22,6 +22,8 @@ public class Memo {
     @Column(name = "contents", nullable = false, length = 500)
     private String contents;
 
+
+
     public Memo(MemoRequestDto memoRequestDto) {
         this.username = memoRequestDto.getUsername();
         this.contents = memoRequestDto.getContents();
